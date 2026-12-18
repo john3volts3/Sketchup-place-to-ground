@@ -109,3 +109,7 @@ dist/                          # Build output (not versioned)
 ### Author
 
 Daniel
+
+## License
+
+MIT — see [LICENSE](LICENSE).
